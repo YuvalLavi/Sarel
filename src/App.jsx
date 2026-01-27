@@ -268,9 +268,9 @@ const Dashboard = ({ navigateTo }) => (
       </div>
 
       <div className="space-y-6">
-        <Card className="bg-gradient-to-br from-yellow-400 to-amber-500 text-gray-900 border-none">
+        <Card className="bg-gradient-to-br from-red-500 to-red-700 text-white border-none">
           <h3 className="text-lg font-bold mb-2">תובנות AI</h3>
-          <p className="text-amber-900 text-sm mb-4">זיהיתי חריגה של 15% בצריכת כפפות במחלקת מיון.</p>
+          <p className="text-red-100 text-sm mb-4">זיהיתי חריגה של 15% בצריכת כפפות במחלקת מיון.</p>
           <div className="h-32 bg-white/20 rounded-lg p-2">
             <ResponsiveContainer width="100%" height="100%">
               <LineChart data={[{v:10}, {v:15}, {v:12}, {v:25}, {v:30}, {v:45}]}>
