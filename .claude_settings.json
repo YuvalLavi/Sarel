@@ -1,0 +1,39 @@
+{
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true
+  },
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Read(./**)",
+      "Write(./**)",
+      "Edit(./**)",
+      "Glob(./**)",
+      "Grep(./**)",
+      "Read(C:\\ClaudeCode\\Sarel\\.auto-claude\\worktrees\\tasks\\003-please-change-ai-box-to-be-in-yellow-background/**)",
+      "Write(C:\\ClaudeCode\\Sarel\\.auto-claude\\worktrees\\tasks\\003-please-change-ai-box-to-be-in-yellow-background/**)",
+      "Edit(C:\\ClaudeCode\\Sarel\\.auto-claude\\worktrees\\tasks\\003-please-change-ai-box-to-be-in-yellow-background/**)",
+      "Glob(C:\\ClaudeCode\\Sarel\\.auto-claude\\worktrees\\tasks\\003-please-change-ai-box-to-be-in-yellow-background/**)",
+      "Grep(C:\\ClaudeCode\\Sarel\\.auto-claude\\worktrees\\tasks\\003-please-change-ai-box-to-be-in-yellow-background/**)",
+      "Read(C:\\ClaudeCode\\Sarel\\.auto-claude\\worktrees\\tasks\\003-please-change-ai-box-to-be-in-yellow-background\\.auto-claude\\specs\\003-please-change-ai-box-to-be-in-yellow-background/**)",
+      "Write(C:\\ClaudeCode\\Sarel\\.auto-claude\\worktrees\\tasks\\003-please-change-ai-box-to-be-in-yellow-background\\.auto-claude\\specs\\003-please-change-ai-box-to-be-in-yellow-background/**)",
+      "Edit(C:\\ClaudeCode\\Sarel\\.auto-claude\\worktrees\\tasks\\003-please-change-ai-box-to-be-in-yellow-background\\.auto-claude\\specs\\003-please-change-ai-box-to-be-in-yellow-background/**)",
+      "Read(C:\\ClaudeCode\\Sarel\\.auto-claude/**)",
+      "Write(C:\\ClaudeCode\\Sarel\\.auto-claude/**)",
+      "Edit(C:\\ClaudeCode\\Sarel\\.auto-claude/**)",
+      "Glob(C:\\ClaudeCode\\Sarel\\.auto-claude/**)",
+      "Grep(C:\\ClaudeCode\\Sarel\\.auto-claude/**)",
+      "Bash(*)",
+      "WebFetch(*)",
+      "WebSearch(*)",
+      "mcp__context7__resolve-library-id(*)",
+      "mcp__context7__get-library-docs(*)",
+      "mcp__graphiti-memory__search_nodes(*)",
+      "mcp__graphiti-memory__search_facts(*)",
+      "mcp__graphiti-memory__add_episode(*)",
+      "mcp__graphiti-memory__get_episodes(*)",
+      "mcp__graphiti-memory__get_entity_edge(*)"
+    ]
+  }
+}
