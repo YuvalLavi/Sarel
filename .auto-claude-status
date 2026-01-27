@@ -1,11 +1,11 @@
 {
   "active": true,
-  "spec": "003-please-change-ai-box-to-be-in-yellow-background",
-  "state": "complete",
+  "spec": "004-please-change-the-ai-window-in-the-dashboard-to-be",
+  "state": "building",
   "subtasks": {
-    "completed": 1,
+    "completed": 0,
     "total": 1,
-    "in_progress": 0,
+    "in_progress": 1,
     "failed": 0
   },
   "phase": {
@@ -19,7 +19,7 @@
   },
   "session": {
     "number": 1,
-    "started_at": "2026-01-27T16:33:04.493367"
+    "started_at": "2026-01-27T17:49:17.930571"
   },
-  "last_update": "2026-01-27T16:34:08.013676"
+  "last_update": "2026-01-27T17:49:18.011852"
 }
